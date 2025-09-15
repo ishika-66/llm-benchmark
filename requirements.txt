@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+requests
+transformers
+peft
+datasets
+dill
+protobuf
+sentencepiece
+accelerate

@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  gpt-oss-20b:
+    build: .
+    container_name: gpt-oss-service
+    ports:
+      - "8001:8001"
+    command: ["uvicorn", "model_server:app", "--host", "0.0.0.0", "--port", "8001"]
+
+  gemma-flash:
+    build: .
+    container_name: gemma-service
+    ports:
+      - "8002:8002"
+    command: ["uvicorn", "model_server:app", "--host", "0.0.0.0", "--port", "8002"]

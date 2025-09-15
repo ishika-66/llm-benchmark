@@ -1,0 +1,122 @@
+[
+    {
+        "date": "2025-01-01",
+        "sales": 1500,
+        "spends": 500,
+        "ross": 30,
+        "profit": 1000,
+        "customers": 150,
+        "discount": 0.1,
+        "cost": 800,
+        "revenue": 1350.0,
+        "growth": 0.15
+    },
+    {
+        "date": "2025-01-02",
+        "sales": 1200,
+        "spends": 450,
+        "ross": 25,
+        "profit": 750,
+        "customers": 120,
+        "discount": 0.05,
+        "cost": 600,
+        "revenue": 1140.0,
+        "growth": 0.10
+    },
+    {
+        "date": "2025-01-03",
+        "sales": 1800,
+        "spends": 600,
+        "ross": 35,
+        "profit": 1200,
+        "customers": 180,
+        "discount": 0.15,
+        "cost": 900,
+        "revenue": 1530.0,
+        "growth": 0.20
+    },
+    {
+        "date": "2025-01-04",
+        "sales": 950,
+        "spends": 350,
+        "ross": 20,
+        "profit": 600,
+        "customers": 90,
+        "discount": 0.0,
+        "cost": 550,
+        "revenue": 950.0,
+        "growth": 0.05
+    },
+    {
+        "date": "2025-01-05",
+        "sales": 2100,
+        "spends": 700,
+        "ross": 40,
+        "profit": 1400,
+        "customers": 200,
+        "discount": 0.2,
+        "cost": 1000,
+        "revenue": 1680.0,
+        "growth": 0.25
+    },
+    {
+        "date": "2025-01-06",
+        "sales": 1450,
+        "spends": 520,
+        "ross": 28,
+        "profit": 930,
+        "customers": 140,
+        "discount": 0.12,
+        "cost": 750,
+        "revenue": 1276.0,
+        "growth": 0.18
+    },
+    {
+        "date": "2025-01-07",
+        "sales": 1600,
+        "spends": 550,
+        "ross": 32,
+        "profit": 1050,
+        "customers": 160,
+        "discount": 0.1,
+        "cost": 850,
+        "revenue": 1440.0,
+        "growth": 0.16
+    },
+    {
+        "date": "2025-01-08",
+        "sales": 1100,
+        "spends": 400,
+        "ross": 23,
+        "profit": 700,
+        "customers": 110,
+        "discount": 0.08,
+        "cost": 650,
+        "revenue": 1012.0,
+        "growth": 0.09
+    },
+    {
+        "date": "2025-01-09",
+        "sales": 1900,
+        "spends": 650,
+        "ross": 38,
+        "profit": 1250,
+        "customers": 190,
+        "discount": 0.18,
+        "cost": 950,
+        "revenue": 1558.0,
+        "growth": 0.22
+    },
+    {
+        "date": "2025-01-10",
+        "sales": 1350,
+        "spends": 480,
+        "ross": 26,
+        "profit": 870,
+        "customers": 130,
+        "discount": 0.07,
+        "cost": 700,
+        "revenue": 1255.5,
+        "growth": 0.14
+    }
+]
